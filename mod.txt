@@ -1,0 +1,12 @@
+[mod]
+name="h- Stuff: Muscle Memory"
+id="hneg_musclememory"
+version="1.0.0"
+priority=50
+author="h-"
+
+[dependencies]
+optional=["doinkoink-mcm"]
+
+[autoload]
+hneg_musclememory="res://hneg_musclememory/Main.gd"
